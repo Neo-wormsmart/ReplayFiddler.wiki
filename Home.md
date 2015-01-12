@@ -5,15 +5,26 @@ This will teach you how to use the program.
 ## Beginner
 These tutorials will be for dummies.
 * [Interface]
+
 * [Editing your first replay]
+
 ## Intermediate
+
 These tutorials will be for those who already know how to use the basic parts of the program, but want to learn more.
+
 * [Editing the Scheme]
+
 * [Forcing Sudden Death]
+
 ## Elite
 These tutorials are for the pros that use the program.
+
 * [Changing Rubberworm Effects Mid-game]
+
 * [Changing Mine Length Mid-game]
+
 ## Neo-fiddler only
+
 These tutorials require Neo-fiddler.
+
 * [Adding Neo-fiddler effects]
